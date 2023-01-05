@@ -1,7 +1,8 @@
 # Training Methods
 
 ## Dreambooth
-Dreambooth is a new approach for "personalizing" text-to-image synthesis models, allowing them to generate novel photorealistic images of specific subjects in different contexts while preserving their key identifying features. The approach involves fine-tuning a pre-trained, diffusion-based text-to-image framework using low-resolution versions of the subject's images and text prompts containing a unique identifier followed by the class name of the subject. A class-specific prior preservation loss is also introduced to prevent overfitting and encourage the generation of diverse instances of the same class.
+Dreambooth is a new approach for "personalizing" text-to-image synthesis models, allowing them to generate novel photorealistic images of specific subjects in different contexts while preserving their key identifying features. The approach involves fine-tuning a pre-trained, diffusion-based text-to-image framework using low-resolution versions of the subject's images and text prompts containing a unique identifier followed by the class name of the subject.<br />
+A class-specific prior preservation loss is also introduced to prevent overfitting and encourage the generation of diverse instances of the same class.
 
 ![image](https://user-images.githubusercontent.com/120954436/210856202-f26866ff-eb1b-462f-ac98-ff8f45f9f0e0.png)
 
