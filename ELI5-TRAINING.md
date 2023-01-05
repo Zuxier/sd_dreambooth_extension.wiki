@@ -27,7 +27,7 @@
 
 # Preamble
 These settings are a starting point and are probably not **optimal**. For better results, read the rest of the wiki and do your own testing to get a better understanding of how to create datasets and configure the settings.  
-The settings on this are for ≥ 12gb VRAM. See the Low VRAM page if you have less.  
+The settings on this are for ≥ 12gb VRAM. See the [[Low VRAM page|Low VRAM]] if you have less.  
 
 # 0. Installation
 [[Installation page|Installation]].
@@ -37,7 +37,7 @@ The most important step - the other settings do not matter if you have bad datas
 
 ## Source Images
 ### What makes good training images?
-- High resolution - images downscaled to 512px squares (or similar, see Bucketing page).
+- High resolution - images downscaled to 512px squares (or similar, see [[Bucketing|Bucketing]] page).
 - Unobstructed view of the training subject
 - Simple composition
 - Variety - If you are training a person, more background/lighting/clothing/facial expression/pose variations are better
@@ -54,15 +54,15 @@ Caption each photo in a text file that matches the photo name (e.g. `dog1.png` &
 1. Open the **Train** tab of the A1111 webui, then go to the **Preprocess images** section.
 2. Set your source and destination directories (don't use the same path for both).
 3. Pick your settings:
-   1. **Create flipped copies** - unchecked
-   2. **Split oversized images** - check to split long photos into multiple squares
-   3. **Auto focal point crop** - check to focus crops around faces
-   4. **Use BLIP for caption** - check to auto-caption real pics, produces captions like `man standing next to chair, red chair`
-   5. **Use deepbooru for caption** - check to auto-caption anime pics, produces captions like `1girl,solo,looking at viewer,hairclip`. (may be useful for real pics too)
+   1. **Create flipped copies** - unchecked.
+   2. **Split oversized images** - check to split long photos into multiple squares.
+   3. **Auto focal point crop** - check to focus crops around faces.
+   4. **Use BLIP for caption** - check to auto-caption real pics, produces captions like `man standing next to chair, red chair`.
+   5. **Use deepbooru for caption** - check to auto-caption anime pics, produces captions like `1girl,solo,looking at viewer,hairclip`. (may be useful for real pics too).
 4. Hit preprocess
 5. Go to your destination directory and review the results:
-   1. Remove or redo bad crops
-   2. Tweak bad captions. Caption words will also be trained, like your keyword, so avoid heavy repetition. See Captioning page for more details.
+   1. Remove or redo bad crops.
+   2. Tweak bad captions. Caption words will also be trained, like your keyword, so avoid heavy repetition. See [[Captioning|Captioning]] page for more details.
 
 # 2. Create a model
 ## Create tab
@@ -92,8 +92,8 @@ Set **Step Ratio of Text Encoder Training** to `20` if you are training a style,
 Set **Dataset Directory** to your dataset path.  
 ### Filewords
 Set **Instance Token**. This will be the keyword you use in prompts after completing your model. This should be a unique word or phrase. Here are some examples:  
-`alexa` - bad. Your source model already has many association for `alexa`  
-`sks123` - bad. This is actually interpreted as `sks` `1` `2` `3`, you may as well pick something like `alexa`  
+`alexa` - bad. Your source model already has many association for `alexa`.  
+`sks123` - bad. This is actually interpreted as `sks` `1` `2` `3`, you may as well pick something like `alexa`.  
 `timwalz` - okay. Combining first and last will give a more unique string than just a first name and is still easy to remember.  
 `ohwx` - great. Taken from the bottom of [this list](https://github.com/2kpr/dreambooth-tokens/blob/main/all_single_tokens_to_4_characters.txt). Totally unique, but hard to remember.  
 
@@ -110,7 +110,7 @@ If you are training multiple concepts, repeat these steps on the other Concept t
 Check all the boxes in the **Checkpoints** section. uncheck all the boxes in the **Diffusion Weights** section.  
 
 # 4. Train
-Training is VRAM intensive. If you have used the WebUI for anything besides Dreambooth, it is recommended that your restart the A1111 project before training (just the backend, you don't need to refresh the webpage). At the time of writing, the UI may freeze, but the training process will continue to run. You can check the true progress in the console running the A1111 project If there is an error that stops training, consult the **Troubleshooting** section of the wiki  
+Training is VRAM intensive. If you have used the WebUI for anything besides Dreambooth, it is recommended that your restart the A1111 project before training (just the backend, you don't need to refresh the webpage). At the time of writing, the UI may freeze, but the training process will continue to run. You can check the true progress in the console running the A1111 project If there is an error that stops training, consult the [[Troubleshooting section|Troubleshooting]] of the wiki.  
 
 Hit the orange **Train** button  
 
