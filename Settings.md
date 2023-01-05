@@ -112,4 +112,3 @@ Here is a list of all the setting that one can edit in the extension
     "Use Lifetime Steps When Saving": "When checked, will save preview images and checkpoints using lifetime steps, versus current training steps.",
     "Use EMA": "Enabling this will provide better results and editability, but cost more VRAM.",
     "Use LORA": "Uses Low-rank Adaptation for Fast Text-to-Image Diffusion Fine-tuning. Uses less VRAM, saves a .pt file instead of a full checkpoint"
-}
