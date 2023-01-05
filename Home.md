@@ -9,16 +9,16 @@ It also adds several other features, including training multiple concepts simult
 
 * [Basics](https://github.com/Zuxier/sd_dreambooth_extension/wiki/Basics)
 * [Installing the extension](https://github.com/Zuxier/sd_dreambooth_extension/wiki/Installation)
-* [ELI5 Training]
+* [ELI5 Training](https://github.com/Zuxier/sd_dreambooth_extension/wiki/ELI5-TRAINING)
 
 **Advanced Stuffs**
 
-* [all settings explained](https://github.com/Zuxier/sd_dreambooth_extension/wiki/Settings)
+* [All settings explained](https://github.com/Zuxier/sd_dreambooth_extension/wiki/Settings)
 * [API](https://github.com/Zuxier/sd_dreambooth_extension/wiki/API)
 
 **Troubleshoot**
 * [Out of memory]
-* [Undertrain/Overtrain]
+* [Overtrain]
 
 **Changelog of main revisions**
 
