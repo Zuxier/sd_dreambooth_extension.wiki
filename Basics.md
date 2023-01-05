@@ -3,5 +3,11 @@
 ## Dreambooth
 Dreambooth is a new approach for "personalizing" text-to-image synthesis models, allowing them to generate novel photorealistic images of specific subjects in different contexts while preserving their key identifying features. The approach involves fine-tuning a pre-trained, diffusion-based text-to-image framework using low-resolution versions of the subject's images and text prompts containing a unique identifier followed by the class name of the subject. A class-specific prior preservation loss is also introduced to prevent overfitting and encourage the generation of diverse instances of the same class.
 ## Finetuning
+Finetuning is the standard approach for big datasets, only the captions of the images are used [filewords].
+This results in a model that doesn't need instance token, but the react to any prompt
+## Hybrid
+By using a Instance Token in combination to [filewords] as instance prompt. The Trained Dataset will be linked to that Instance Token.
+This minimize the bleed but requires the token in every prompt (ohwx french bulldog)
+  
 ## Lora
 LoRA, fine-tunes the "residual" of a model instead of the entire model by decomposing it into low-rank matrices and only fine-tuning certain parameters, such as the attention layers of a transformer model. This results in a much smaller model.
