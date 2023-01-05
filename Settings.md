@@ -75,86 +75,252 @@ Generate a checkpoint at the current training level.<BR>
 Generate Class Images<BR>
 Create classification images using training settings without training.<BR>
 <BR>
-Generate Classification Images Using txt2img: Use the source checkpoint and TXT2IMG to generate class images.
-Generate Graph: Generate graphs from training logs showing learning rate and loss averages over the course of training.
-Generate lora weights when saving during training.: When enable. lora .pt files will be generated at each specified epoch interval during training. This also affects whether .pt files will be generated when manually clicking the 'Save Weights' button.
-Generate lora weights when training completes.: When enable. lora .pt files will be generated when training completes.
-Generate lora weights when training is cancelled.: When enable. lora .pt files will be generated when training is cancelled by the user.
-Generate Sample Images: Generate sample images using the currently saved diffusers model.
-Generate Samples: Trigger sample generation after the next training epoch.
-Gradient Accumulation Steps: Number of updates steps to accumulate before performing a backward/update pass. You should try to make this the same as your batch size.
-Gradient Checkpointing: This is a technique to reduce memory usage by clearing activations of certain layers and recomputing them during a backward pass. Effectivel. this trades extra computation time for reduced memory usage.
-Graph Smoothing Steps: How many timesteps to smooth graph data over. A lower value means a more jagged graph with more informatio. higher value will make things prettier but slightly less accurate.
-Half Model: Enable this to generate model with fp16 precision. Results in a smaller checkpoint with minimal loss in quality.
-HuggingFace Token: Your huggingface token to use for cloning files.
-Import Model from Huggingface Hub: Import a model from Huggingface.co instead of using a local checkpoint. Hub model MUST contain diffusion weights.
-Instance Prompt: A prompt describing the subject. Use [Filewords] to parse image filename/.txt to insert existing prompt here.
-Instance Token: When using [filewords. this is the instance identifier that is unique to your subject. Should be a single word.
-Learning Rate Scheduler: The learning rate scheduler to use. All schedulers use the provided warmup time except for 'constant'.
-Learning Rate Warmup Steps: Number of steps for the warmup in the lr scheduler. LR will start at 0 and increase to this value over the specified number of steps.
-Learning Rate: The rate at which the model learns. Default is 2e-6.
-Load Settings: Load last saved training parameters for the model.
-Log Memory: Log the current GPU memory usage.
-Lora Model: The Lora model to load for continued fine-tuning or checkpoint generation.
-Lora UNET Learning Rate: The learning rate at which to train lora unet. Regular learning rate is ignored.
-Lora Text Learning Rate: The learning rate at which to train lora text encoder. Regular learning rate is ignored.
-Lora Text Weight: What percentage of the lora weights should be applied to the text encoder when creating a checkpoint.
-Lora Weight: What percentage of the lora weights should be applied to the unet when creating a checkpoint.
-Max Token Length: Maximum token length to respect. You probably want to leave this at 75.
-Memory Attention: The type of memory attention to use. 'Xformers' will provide better performance than flash_attentio. but requires a separate installation.
-Min Learning Rate: The minimum learning rate to decrease to over time.
-Mixed Precision: Use FP16 or BF16 (if available) will help improve memory performance. Required when using 'xformers'.
-Model Path: The URL to the model on huggingface. Should be in the format of 'developer/model_name'.
-Model: The model to train.
-Name: The name of the model to create.
-Number of Hard Resets: Number of hard resets of the lr in cosine_with_restarts scheduler.
-Number of Samples to Generate: How many samples to generate per subject.
-Pad Tokens: Pad the input images token length to this amount. You probably want to do this.
-Pause After N Epochs: Number of epochs after which training will be paused for the specified time. Useful if you want to give your GPU a rest.
-Performance Wizard (WIP): Attempt to automatically set training parameters based on total VRAM. Still under development.
-Polynomial Power: Power factor of the polynomial scheduler.
-Pretrained VAE Name or Path: To use an alternate VA. you can specify the path to a directory containing a pytorch_model.bin representing your VAE.
-Preview Prompts: Generate a JSON representation of prompt data used for training.
-Prior Loss Weight: Prior loss weight.
-Resolution: The resolution of input images. You probably want to pre-process them to match this.
-Sample CFG Scale: The Classifier-Free Guidance Scale to use for preview images.
-Sample Image Prompt: The prompt to use when generating preview images.
-Sample Prompt: The prompt to use to generate a sample imag.
-Sample Prompt Template File: The path to a txt file to use for sample prompts. Use [filewords] or [name] to insert class token in sample prompt.
-Sample Negative Prompt: A negative prompt to use when generating preview images.
-Sample Seed: The seed to use when generating samples. Set to -1 to use a random seed every time.
-Sample Steps: The number of steps to use when generating classifier/regularization images.
-Sanity Sample Prompt: A prompt used to generate a 'baseline' image that will be created with other samples to verify model fidelity.
-Sanity Sample Seed: The seed to use when generating the validation sample image. -1 is not supported.
-Scale Position: The percent in training where the 'final' learning rate should be achieved. If training at 100 epochs and this is set to 0.2. the final LR will be reached at epoch 25.
-Save Checkpoint to Subdirectory: When enable. checkpoints will be saved to a subdirectory in the selected checkpoints folder.
-Save Settings: Save the current training parameters to the model config file.
-Save separate diffusers snapshots when saving during training.:When enable. a unique snapshot of the diffusion weights will be saved at each specified epoch interval. This uses more HDD space (A LOT. but allows resuming from trainin. including the optimizer state.
-Save separate diffusers snapshots when training completes.:When enable. a unique snapshot of the diffusion weights will be saved when training completes. This uses more HDD spac. but allows resuming from training including the optimizer state.
-Save separate diffusers snapshots when training is cancelled.:When enable. a unique snapshot of the diffusion weights will be saved when training is canceled. This uses more HDD spac. but allows resuming from training including the optimizer state.
-Save Model Frequency (Epochs): Save a checkpoint every N epochs.
-Save Preview(s) Frequency (Epochs): Generate preview images every N epochs.
-Save Model Frequency (Step): Save a checkpoint every N epochs. Must be divisible by batch number.
-Save Preview(s) Frequency (Step): Generate preview images every N steps. Must be divisible by batch number.
-Save Weights: Save weights/checkpoint/snapshot as specified in the saving section for saving 'during' training.
-Scheduler: Model scheduler to use. Only applies to models before 2.0.
-Set Gradients to None When Zeroing: When performing the backwards pas. gradients will be set to non. instead of creating a new empty tensor. This will slightly improve VRAM.
-Shuffle Tags: When enable. tags after the first .' in a prompt will be randomly ordere. which can potentially improve training.
-Shuffle After Epoch: When enable. will shuffle the dataset after the first epoch. Will enable text encoder training and latent caching (More VRAM).
-Source Checkpoint: The source checkpoint to extract for training.
-Text Encoder Epochs: The number of steps per image (Epoch) to train the text encoder for. Set to -1 to train the same amount as the Une. set to 0 to not train at all.
-Total Number of Class/Reg Images: Total number of classification/regularization images to use. If no images exis. they will be generated. Set to 0 to disable prior preservation.
-Train Text Encoder: Enabling this will provide better results and editabilit. but cost more VRAM.
-Train: Start training.
-Train Imagic Only: Uses Imagic for training instead of full dreamboot. useful for training with a single instance image.
-Training Steps Per Image (Epochs): This is the total number of training steps that will be performed on each instance image.
-Training Wizard (Object/Style): Calculate training parameters for a non-human subject based on number of instance images and set larning rate. Disables prior preservation.
-Training Wizard (Person): Calculate training parameters for a human subject based on number of instance images and set learning rate. Enables prior preservation.
-Use 8bit Adam: Enable this to save VRAM.
-Use CPU Only (SLOW): Guess what - this will be incredibly slo. but it will work for < 8GB GPUs.
-Use Concepts List: Train multiple concepts from a JSON file or string.
-Use Epoch Values for Save Frequency: When enable. save frequencies below are based on number of epochs. When disable. frequencies are based on number of training steps.
-Use Lifetime Epochs When Saving: When checke. will save preview images and checkpoints using lifetime epoch. versus current training epochs.
-Use Lifetime Steps When Saving: When checke. will save preview images and checkpoints using lifetime step. versus current training steps.
-Use EMA: Enabling this will provide better results and editabilit. but cost more VRAM.
-Use LORA: Uses Low-rank Adaptation for Fast Text-to-Image Diffusion Fine-tuning. Uses less VRA. saves a .pt file instead of a full checkpoint
+Generate Classification Images Using txt2img<BR>
+Use the source checkpoint and TXT2IMG to generate class images. Generate Graph<BR>
+Generate graphs from training logs showing learning rate and loss averages over the course of training. Generate lora weights when saving during training.<BR>
+When enable. lora .pt files will be generated at each specified epoch interval during training. This also affects whether .pt files will be generated when manually clicking the 'Save Weights' button. Generate lora weights when training completes.<BR>
+When enable. lora .pt files will be generated when training completes. Generate lora weights when training is cancelled.<BR>
+When enable. lora .pt files will be generated when training is cancelled by the user. Generate Sample Images<BR>
+Generate sample images using the currently saved diffusers model. Generate Samples<BR>
+Trigger sample generation after the next training epoch. Gradient Accumulation Steps<BR>
+Number of updates steps to accumulate before performing a backward/update pass. You should try to make this the same as your batch size. Gradient Checkpointing<BR>
+This is a technique to reduce memory usage by clearing activations of certain layers and recomputing them during a backward pass. Effectivel. this trades extra computation time for reduced memory usage. Graph Smoothing Steps<BR>
+How many timesteps to smooth graph data over. A lower value means a more jagged graph with more informatio. higher value will make things prettier but slightly less accurate. Half Model<BR>
+Enable this to generate model with fp16 precision. Results in a smaller checkpoint with minimal loss in quality. HuggingFace Token<BR>
+Your huggingface token to use for cloning files. Import Model from Huggingface Hub<BR>
+Import a model from Huggingface.co instead of using a local checkpoint. Hub model MUST contain diffusion weights. Instance Prompt<BR>
+A prompt describing the subject. Use [Filewords] to parse image filename/.txt to insert existing prompt here. Instance Token<BR>
+When using [filewords. this is the instance identifier that is unique to your subject. Should be a single word. Learning Rate Scheduler<BR>
+The learning rate scheduler to use. All schedulers use the provided warmup time except for 'constant'. Learning Rate Warmup Steps<BR>
+Number of steps for the warmup in the lr scheduler. LR will start at 0 and increase to this value over the specified number of steps. Learning Rate<BR>
+The rate at which the model learns. Default is 2e-6. Load Settings<BR>
+Load last saved training parameters for the model. Log Memory<BR>
+Log the current GPU memory usage. Lora Model<BR>
+The Lora model to load for continued fine-tuning or checkpoint generation. Lora UNET Learning Rate<BR>
+The learning rate at which to train lora unet. Regular learning rate is ignored. Lora Text Learning Rate<BR>
+The learning rate at which to train lora text encoder. Regular learning rate is ignored. Lora Text Weight<BR>
+What percentage of the lora weights should be applied to the text encoder when creating a checkpoint. Lora Weight<BR>
+What percentage of the lora weights should be applied to the unet when creating a checkpoint. Max Token Length<BR>
+Maximum token length to respect. You probably want to leave this at 75. Memory Attention<BR>
+The type of memory attention to use. 'Xformers' will provide better performance than flash_attentio. but requires a separate installation. Min Learning Rate<BR>
+The minimum learning rate to decrease to over time. Mixed Precision<BR>
+Use FP16 or BF16 (if available) will help improve memory performance. Required when using 'xformers'. Model Path<BR>
+The URL to the model on huggingface. Should be in the format of 'developer/model_name'. Model<BR>
+The model to train. Name<BR>
+The name of the model to create. Number of Hard Resets<BR>
+Number of hard resets of the lr in cosine_with_restarts scheduler. Number of Samples to Generate<BR>
+How many samples to generate per subject. Pad Tokens<BR>
+Pad the input images token length to this amount. You probably want to do this. Pause After N Epochs<BR>
+Number of epochs after which training will be paused for the specified time. Useful if you want to give your GPU a rest. Performance Wizard (WIP)<BR>
+Attempt to automatically set training parameters based on total VRAM. Still under development. Polynomial Power<BR>
+Power factor of the polynomial scheduler. Pretrained VAE Name or Path<BR>
+To use an alternate VA. you can specify the path to a directory containing a pytorch_model.bin representing your VAE. Preview Prompts<BR>
+Generate a JSON representation of prompt data used for training. Prior Loss Weight<BR>
+Prior loss weight. Resolution<BR>
+The resolution of input images. You probably want to pre-process them to match this. Sample CFG Scale<BR>
+The Classifier-Free Guidance Scale to use for preview images. Sample Image Prompt<BR>
+The prompt to use when generating preview images. Sample Prompt<BR>
+The prompt to use to generate a sample imag. Sample Prompt Template File<BR>
+The path to a txt file to use for sample prompts. Use [filewords] or [name] to insert class token in sample prompt. Sample Negative Prompt<BR>
+A negative prompt to use when generating preview images. Sample Seed<BR>
+The seed to use when generating samples. Set to -1 to use a random seed every time. Sample Steps<BR>
+The number of steps to use when generating classifier/regularization images. Sanity Sample Prompt<BR>
+A prompt used to generate a 'baseline' image that will be created with other samples to verify model fidelity. Sanity Sample Seed<BR>
+The seed to use when generating the validation sample image. -1 is not supported. Scale Position<BR>
+The percent in training where the 'final' learning rate should be achieved. If training at 100 epochs and this is set to 0.2. the final LR will be reached at epoch 25. Save Checkpoint to Subdirectory<BR>
+When enable. checkpoints will be saved to a subdirectory in the selected checkpoints folder. Save Settings<BR>
+Save the current training parameters to the model config file. Save separate diffusers snapshots when saving during training.<BR>
+When enable. a unique snapshot of the diffusion weights will be saved at each specified epoch interval. This uses more HDD space (A LOT. but allows resuming from trainin. including the optimizer state. Save separate diffusers snapshots when training completes.<BR>
+When enable. a unique snapshot of the diffusion weights will be saved when training completes. This uses more HDD spac. but allows resuming from training including the optimizer state. Save separate diffusers snapshots when training is cancelled.<BR>
+When enable. a unique snapshot of the diffusion weights will be saved when training is canceled. This uses more HDD spac. but allows resuming from training including the optimizer state. Save Model Frequency (Epochs)<BR>
+Save a checkpoint every N epochs. Save Preview(s) Frequency (Epochs)<BR>
+Generate preview images every N epochs. Save Model Frequency (Step)<BR>
+Save a checkpoint every N epochs. Must be divisible by batch number. Save Preview(s) Frequency (Step)<BR>
+Generate preview images every N steps. Must be divisible by batch number. Save Weights<BR>
+Save weights/checkpoint/snapshot as specified in the saving section for saving 'during' training. Scheduler<BR>
+Model scheduler to use. Only applies to models before 2.0. Set Gradients to None When Zeroing<BR>
+When performing the backwards pas. gradients will be set to non. instead of creating a new empty tensor. This will slightly improve VRAM. Shuffle Tags<BR>
+When enable. tags after the first .' in a prompt will be randomly ordere. which can potentially improve training. Shuffle After Epoch<BR>
+When enable. will shuffle the dataset after the first epoch. Will enable text encoder training and latent caching (More VRAM). Source Checkpoint<BR>
+The source checkpoint to extract for training. Text Encoder Epochs<BR>
+The number of steps per image (Epoch) to train the text encoder for. Set to -1 to train the same amount as the Une. set to 0 to not train at all. Total Number of Class/Reg Images<BR>
+Total number of classification/regularization images to use. If no images exis. they will be generated. Set to 0 to disable prior preservation. Train Text Encoder<BR>
+Enabling this will provide better results and editabilit. but cost more VRAM. Train<BR>
+Start training. Train Imagic Only<BR>
+Uses Imagic for training instead of full dreamboot. useful for training with a single instance image. Training Steps Per Image (Epochs)<BR>
+This is the total number of training steps that will be performed on each instance image. Training Wizard (Object/Style)<BR>
+Calculate training parameters for a non-human subject based on number of instance images and set larning rate. Disables prior preservation. Training Wizard (Person)<BR>
+Calculate training parameters for a human subject based on number of instance images and set learning rate. Enables prior preservation. Use 8bit Adam<BR>
+Enable this to save VRAM. Use CPU Only (SLOW)<BR>
+Guess what - this will be incredibly slo. but it will work for < 8GB GPUs. Use Concepts List<BR>
+Train multiple concepts from a JSON file or string. Use Epoch Values for Save Frequency<BR>
+When enable. save frequencies below are based on number of epochs. When disable. frequencies are based on number of training steps. Use Lifetime Epochs When Saving<BR>
+When checke. will save preview images and checkpoints using lifetime epoch. versus current training epochs. Use Lifetime Steps When Saving<BR>
+When checke. will save preview images and checkpoints using lifetime step. versus current training steps. Use EMA<BR>
+Enabling this will provide better results and editabilit. but cost more VRAM. Use LORA<BR>
+Uses Low-rank Adaptation for Fast Text-to-Image Diffusion Fine-tuning. Uses less VRA. saves a .pt file instead of a full checkpointGenerate Classification Images Using txt2img<BR>
+Use the source checkpoint and TXT2IMG to generate class images.<BR>
+Generate Graph<BR>
+Generate graphs from training logs showing learning rate and loss averages over the course of training.<BR>
+Generate lora weights when saving during training.<BR>
+When enable. lora .pt files will be generated at each specified epoch interval during training. This also affects whether .pt files will be generated when manually clicking the 'Save Weights' button.<BR>
+Generate lora weights when training completes.<BR>
+When enable. lora .pt files will be generated when training completes.<BR>
+Generate lora weights when training is cancelled.<BR>
+When enable. lora .pt files will be generated when training is cancelled by the user.<BR>
+Generate Sample Images<BR>
+Generate sample images using the currently saved diffusers model.<BR>
+Generate Samples<BR>
+Trigger sample generation after the next training epoch.<BR>
+Gradient Accumulation Steps<BR>
+Number of updates steps to accumulate before performing a backward/update pass. You should try to make this the same as your batch size.<BR>
+Gradient Checkpointing<BR>
+This is a technique to reduce memory usage by clearing activations of certain layers and recomputing them during a backward pass. Effectivel. this trades extra computation time for reduced memory usage.<BR>
+Graph Smoothing Steps<BR>
+How many timesteps to smooth graph data over. A lower value means a more jagged graph with more informatio. higher value will make things prettier but slightly less accurate.<BR>
+Half Model<BR>
+Enable this to generate model with fp16 precision. Results in a smaller checkpoint with minimal loss in quality.<BR>
+HuggingFace Token<BR>
+Your huggingface token to use for cloning files.<BR>
+Import Model from Huggingface Hub<BR>
+Import a model from Huggingface.co instead of using a local checkpoint. Hub model MUST contain diffusion weights.<BR>
+Instance Prompt<BR>
+A prompt describing the subject. Use [Filewords] to parse image filename/.txt to insert existing prompt here.<BR>
+Instance Token<BR>
+When using [filewords. this is the instance identifier that is unique to your subject. Should be a single word.<BR>
+Learning Rate Scheduler<BR>
+The learning rate scheduler to use. All schedulers use the provided warmup time except for 'constant'.<BR>
+Learning Rate Warmup Steps<BR>
+Number of steps for the warmup in the lr scheduler. LR will start at 0 and increase to this value over the specified number of steps.<BR>
+Learning Rate<BR>
+The rate at which the model learns. Default is 2e-6.<BR>
+Load Settings<BR>
+Load last saved training parameters for the model.<BR>
+Log Memory<BR>
+Log the current GPU memory usage.<BR>
+Lora Model<BR>
+The Lora model to load for continued fine-tuning or checkpoint generation.<BR>
+Lora UNET Learning Rate<BR>
+The learning rate at which to train lora unet. Regular learning rate is ignored.<BR>
+Lora Text Learning Rate<BR>
+The learning rate at which to train lora text encoder. Regular learning rate is ignored.<BR>
+Lora Text Weight<BR>
+What percentage of the lora weights should be applied to the text encoder when creating a checkpoint.<BR>
+Lora Weight<BR>
+What percentage of the lora weights should be applied to the unet when creating a checkpoint.<BR>
+Max Token Length<BR>
+Maximum token length to respect. You probably want to leave this at 75.<BR>
+Memory Attention<BR>
+The type of memory attention to use. 'Xformers' will provide better performance than flash_attentio. but requires a separate installation.<BR>
+Min Learning Rate<BR>
+The minimum learning rate to decrease to over time.<BR>
+Mixed Precision<BR>
+Use FP16 or BF16 (if available) will help improve memory performance. Required when using 'xformers'.<BR>
+Model Path<BR>
+The URL to the model on huggingface. Should be in the format of 'developer/model_name'.<BR>
+Model<BR>
+The model to train.<BR>
+Name<BR>
+The name of the model to create.<BR>
+Number of Hard Resets<BR>
+Number of hard resets of the lr in cosine_with_restarts scheduler.<BR>
+Number of Samples to Generate<BR>
+How many samples to generate per subject.<BR>
+Pad Tokens<BR>
+Pad the input images token length to this amount. You probably want to do this.<BR>
+Pause After N Epochs<BR>
+Number of epochs after which training will be paused for the specified time. Useful if you want to give your GPU a rest.<BR>
+Performance Wizard (WIP)<BR>
+Attempt to automatically set training parameters based on total VRAM. Still under development.<BR>
+Polynomial Power<BR>
+Power factor of the polynomial scheduler.<BR>
+Pretrained VAE Name or Path<BR>
+To use an alternate VA. you can specify the path to a directory containing a pytorch_model.bin representing your VAE.<BR>
+Preview Prompts<BR>
+Generate a JSON representation of prompt data used for training.<BR>
+Prior Loss Weight<BR>
+Prior loss weight.<BR>
+Resolution<BR>
+The resolution of input images. You probably want to pre-process them to match this.<BR>
+Sample CFG Scale<BR>
+The Classifier-Free Guidance Scale to use for preview images.<BR>
+Sample Image Prompt<BR>
+The prompt to use when generating preview images.<BR>
+Sample Prompt<BR>
+The prompt to use to generate a sample imag.<BR>
+Sample Prompt Template File<BR>
+The path to a txt file to use for sample prompts. Use [filewords] or [name] to insert class token in sample prompt.<BR>
+Sample Negative Prompt<BR>
+A negative prompt to use when generating preview images.<BR>
+Sample Seed<BR>
+The seed to use when generating samples. Set to -1 to use a random seed every time.<BR>
+Sample Steps<BR>
+The number of steps to use when generating classifier/regularization images.<BR>
+Sanity Sample Prompt<BR>
+A prompt used to generate a 'baseline' image that will be created with other samples to verify model fidelity.<BR>
+Sanity Sample Seed<BR>
+The seed to use when generating the validation sample image. -1 is not supported.<BR>
+Scale Position<BR>
+The percent in training where the 'final' learning rate should be achieved. If training at 100 epochs and this is set to 0.2. the final LR will be reached at epoch 25.<BR>
+Save Checkpoint to Subdirectory<BR>
+When enable. checkpoints will be saved to a subdirectory in the selected checkpoints folder.<BR>
+Save Settings<BR>
+Save the current training parameters to the model config file.<BR>
+Save separate diffusers snapshots when saving during training.<BR>
+When enable. a unique snapshot of the diffusion weights will be saved at each specified epoch interval. This uses more HDD space (A LOT. but allows resuming from trainin. including the optimizer state.<BR>
+Save separate diffusers snapshots when training completes.<BR>
+When enable. a unique snapshot of the diffusion weights will be saved when training completes. This uses more HDD spac. but allows resuming from training including the optimizer state.<BR>
+Save separate diffusers snapshots when training is cancelled.<BR>
+When enable. a unique snapshot of the diffusion weights will be saved when training is canceled. This uses more HDD spac. but allows resuming from training including the optimizer state.<BR>
+Save Model Frequency (Epochs)<BR>
+Save a checkpoint every N epochs.<BR>
+Save Preview(s) Frequency (Epochs)<BR>
+Generate preview images every N epochs.<BR>
+Save Model Frequency (Step)<BR>
+Save a checkpoint every N epochs. Must be divisible by batch number.<BR>
+Save Preview(s) Frequency (Step)<BR>
+Generate preview images every N steps. Must be divisible by batch number.<BR>
+Save Weights<BR>
+Save weights/checkpoint/snapshot as specified in the saving section for saving 'during' training.<BR>
+Scheduler<BR>
+Model scheduler to use. Only applies to models before 2.0.<BR>
+Set Gradients to None When Zeroing<BR>
+When performing the backwards pas. gradients will be set to non. instead of creating a new empty tensor. This will slightly improve VRAM.<BR>
+Shuffle Tags<BR>
+When enable. tags after the first .' in a prompt will be randomly ordere. which can potentially improve training.<BR>
+Shuffle After Epoch<BR>
+When enable. will shuffle the dataset after the first epoch. Will enable text encoder training and latent caching (More VRAM).<BR>
+Source Checkpoint<BR>
+The source checkpoint to extract for training.<BR>
+Text Encoder Epochs<BR>
+The number of steps per image (Epoch) to train the text encoder for. Set to -1 to train the same amount as the Une. set to 0 to not train at all.<BR>
+Total Number of Class/Reg Images<BR>
+Total number of classification/regularization images to use. If no images exis. they will be generated. Set to 0 to disable prior preservation.<BR>
+Train Text Encoder<BR>
+Enabling this will provide better results and editabilit. but cost more VRAM.<BR>
+Train<BR>
+Start training.<BR>
+Train Imagic Only<BR>
+Uses Imagic for training instead of full dreamboot. useful for training with a single instance image.<BR>
+Training Steps Per Image (Epochs)<BR>
+This is the total number of training steps that will be performed on each instance image.<BR>
+Training Wizard (Object/Style)<BR>
+Calculate training parameters for a non-human subject based on number of instance images and set larning rate. Disables prior preservation.<BR>
+Training Wizard (Person)<BR>
+Calculate training parameters for a human subject based on number of instance images and set learning rate. Enables prior preservation.<BR>
+Use 8bit Adam<BR>
+Enable this to save VRAM.<BR>
+Use CPU Only (SLOW)<BR>
+Guess what - this will be incredibly slo. but it will work for < 8GB GPUs.<BR>
+Use Concepts List<BR>
+Train multiple concepts from a JSON file or string.<BR>
+Use Epoch Values for Save Frequency<BR>
+When enable. save frequencies below are based on number of epochs. When disable. frequencies are based on number of training steps.<BR>
+Use Lifetime Epochs When Saving<BR>
+When checke. will save preview images and checkpoints using lifetime epoch. versus current training epochs.<BR>
+Use Lifetime Steps When Saving<BR>
+When checke. will save preview images and checkpoints using lifetime step. versus current training steps.<BR>
+Use EMA<BR>
+Enabling this will provide better results and editabilit. but cost more VRAM.<BR>
+Use LORA<BR>
+Uses Low-rank Adaptation for Fast Text-to-Image Diffusion Fine-tuning. Uses less VRA. saves a .pt file instead of a full checkpoint<BR>
