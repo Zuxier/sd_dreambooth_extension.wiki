@@ -30,10 +30,10 @@ These settings are a starting point and are probably not **optimal**. For better
 The settings on this are for ≥ 12gb VRAM. See the Low VRAM page if you have less.  
 
 # 0. Installation
-[[Installation page|Installation]].
+// link to installation page
 
 # 1. Create a dataset
-The most important step - the other settings do not matter if you have bad dataset images. Place all of your images in 1 directory.  
+The most important step - the other settings do not matter if you have bad dataset images. Place your images in 1 directory.  
 
 ## Source Images
 ### What makes good training images?
@@ -48,7 +48,7 @@ The most important step - the other settings do not matter if you have bad datas
 - Duplicates or high similarity
 - Images where the subject is not the main focus
 
-DreamBooth with "learn" all of the image (objects,colors,sharpness,background,etc) and associate them with your keyword. Your goal is maximize the overlap of your subject in the images and minimize the overlap of everything else.  
+DreamBooth with "learn" the whole image (objects,colors,sharpness,background,etc) and associate them with your keyword. Your goal is maximize the overlap of your subject in the images and minimize the overlap of everything else.  
 ## Preprocess
 Caption each photo in a text file that matches the photo name (e.g. `dog1.png` & `dog1.txt`). We recommend the following process:  
 1. Open the **Train** tab of the A1111 webui, then go to the **Preprocess images** section.
@@ -96,7 +96,7 @@ Set **Instance Token**. This will be the keyword you use in prompts after comple
 `sks123` - bad. This is actually interpreted as `sks` `1` `2` `3`, you may as well pick something like `alexa`  
 `timwalz` - okay. Combining first and last will give a more unique string than just a first name and is still easy to remember.  
 `ohwx nlwx` - great. These 2 are taken from the bottom of [this list](https://github.com/2kpr/dreambooth-tokens/blob/main/all_single_tokens_to_4_characters.txt). They are totally unique, but hard to remember.  
-Set **Class Token**. This is the initializer for your token. If you are training on pictures of your dog, you would put `dog` or `photo of dog`. This description should match all of your dataset images.
+Set **Class Token**. This is the initializer for your token. If you are training on pictures of your dog, you would put `dog` or `photo of dog` if they're all photos.
 ### Prompts
 Set **Instance Prompt** to `[filewords]`.  
 Set **Token Prompt** to `[filewords]`.  
