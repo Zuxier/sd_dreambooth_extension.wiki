@@ -5,7 +5,7 @@
 
 * [Basics](https://github.com/Zuxier/sd_dreambooth_extension/wiki/Basics)
 * [Installing the extension](https://github.com/Zuxier/sd_dreambooth_extension/wiki/Installation)
-* [ELI5 Training]
+* [ELI5 Training](https://github.com/Zuxier/sd_dreambooth_extension/wiki/ELI5-TRAINING)
 
 **Advanced Stuffs**
 
