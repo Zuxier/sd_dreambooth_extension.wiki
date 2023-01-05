@@ -1,6 +1,6 @@
 Here is a list of all the setting that one can edit in the extension
 
-**Amount of time to pause between Epochs (s):**<BR>
+**Amount of time to pause between Epochs (in seconds)
 When 'Pause After N Epochs' is greater than 0, this is the amount of time, in seconds, that training will be paused for <BR>
 **API Key:**<BR>
 Used for securing the Web API. Click the refresh button to the right to (re)generate your key, the trash icon to remove it.<BR>
