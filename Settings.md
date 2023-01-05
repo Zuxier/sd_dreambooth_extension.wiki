@@ -59,6 +59,7 @@ If using [filewords. this tells the string builder how the existing prompts are 
 <BR>
 **Extract EMA Weights**<BR>
 If EMA weights are saved in a mode. these will be extracted instead of the full Unet. Probably not necessary for training or fine-tuning.<BR>
+<BR>
 **Generate A .ckpt file when saving during training.**<BR>
 When enable. a checkpoint will be generated at the specified epoch intervals while training is active. This also controls manual generation using the 'save weights' button while training is active.<BR>
 <BR>
