@@ -1,7 +1,7 @@
 <!-- TOC -->
 * [Preamble](#preamble)
 * [0. Installation](#0-installation)
-* [1. Create a data set](#1-create-a-data-set)
+* [1. Create a dataset](#1-create-a-data-set)
   * [Source Images](#source-images)
     * [What makes good training images?](#what-makes-good-training-images)
     * [What makes bad training images?](#what-makes-bad-training-images)
@@ -32,8 +32,8 @@ The settings on this are for ≥ 12gb VRAM. See the Low VRAM page if you have le
 # 0. Installation
 // link to installation page
 
-# 1. Create a data set
-The most important step - the other settings do not matter if you have bad data set images. Place all of your images in 1 directory.  
+# 1. Create a dataset
+The most important step - the other settings do not matter if you have bad dataset images. Place all of your images in 1 directory.  
 
 ## Source Images
 ### What makes good training images?
@@ -77,7 +77,7 @@ Hit **Performance Wizard**.
 ### General
 Uncheck **Generate Classification Images Using txt2img**
 ### Intervals
-Set **Training Steps Per Image (Epochs)** to the result of `10,000/(# data set pics)`. This is how many additional epochs will run when you hit train.  
+Set **Training Steps Per Image (Epochs)** to the result of `10,000/(# dataset pics)`. This is how many additional epochs will run when you hit train.  
 Set **Amount of time to pause between Epochs** to `0`.  
 Set **Save Preview(s) Frequency (Epochs)** to `0`.  
 ### Learning Rate
@@ -89,14 +89,14 @@ Set **Step Ratio of Text Encoder Training** to `20` if you are training a style,
 ## Concepts tab
 **DO NOT** hit training wizard on this tab.  
 ### Directories
-Set **Dataset Directory** to your data set path.  
+Set **Dataset Directory** to your dataset path.  
 ### Filewords
 Set **Instance Token**. This will be the keyword you use in prompts after completing your model. This should be a unique word or phrase. Here are some examples:  
 `alexa` - bad. Your source model already has many association for `alexa`  
-`sks123` - bad. This is actually interpreted as `sks` `1` `2` `3`, you might as well pick something like `alexa`  
+`sks123` - bad. This is actually interpreted as `sks` `1` `2` `3`, you may as well pick something like `alexa`  
 `timwalz` - okay. Combining first and last will give a more unique string than just a first name and is still easy to remember.  
 `ohwx nlwx` - great. These 2 are taken from the bottom of [this list](https://github.com/2kpr/dreambooth-tokens/blob/main/all_single_tokens_to_4_characters.txt). They are totally unique, but hard to remember.  
-Set **Class Token**. This is the initializer for your token. If you are training on pictures of your dog, you would put `dog` or `photo of dog`. This description should match all of your data set images.
+Set **Class Token**. This is the initializer for your token. If you are training on pictures of your dog, you would put `dog` or `photo of dog`. This description should match all of your dataset images.
 ### Prompts
 Set **Instance Prompt** to `[filewords]`.  
 Set **Token Prompt** to `[filewords]`.  
