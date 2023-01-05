@@ -15,7 +15,7 @@ It also adds several other features, including training multiple concepts simult
 
 **Troubleshoot**
 * [Out of memory]
-* [Overtrain]
+* [Undertrain/Overtrain]
 
 **Changelog of main revisions**
 
