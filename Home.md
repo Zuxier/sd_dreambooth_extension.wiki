@@ -9,6 +9,7 @@ It also adds several other features, including training multiple concepts simult
 
 * [Basics](https://github.com/Zuxier/sd_dreambooth_extension/wiki/Basics)
 * [Installing the extension](https://github.com/Zuxier/sd_dreambooth_extension/wiki/Installation)
+* [ELI5 Training]
 
 **Advanced Stuffs**
 
