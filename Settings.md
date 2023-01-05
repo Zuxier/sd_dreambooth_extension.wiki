@@ -3,12 +3,14 @@ Here is a list of all the setting that one can edit in the extension
 **Amount of time to pause between Epochs (s):**<BR>
 When 'Pause After N Epochs' is greater than 0, this is the amount of time, in seconds, that training will be paused for <BR>
 **API Key:**<BR>
-Used for securing the Web API. Click the refresh button to the right to (re)generate your key, the trash icon to remove it.
-**Apply Horizontal Flip:**
-"Randomly decide to flip images horizontally.",
-    "Batch Size": "How many images to process at once per training step?",
-    "Cache Latents": "When this box is checked latents will be cached. Caching latents will use more VRAM, but improve training speed.",
-    "Cancel": "Cancel training.",
+Used for securing the Web API. Click the refresh button to the right to (re)generate your key, the trash icon to remove it.<BR>
+**Apply Horizontal Flip:**<BR>
+Randomly decide to flip images horizontally.<BR>
+**Batch Size**<BR>
+"How many images to process at once per training step?",<BR>
+**Cache Latents**<BR>
+When this box is checked latents will be cached. Caching latents will use more VRAM, but improve training speed.<BR>
+
     "Center Crop": "If an image is too large, crop it from the center.",
     "Class Batch Size": "How many classifier/regularization images to generate at once.",
     "Class Prompt": "A prompt for generating classification/regularization images. See the readme for more info.",
