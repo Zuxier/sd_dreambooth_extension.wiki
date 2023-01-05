@@ -7,7 +7,7 @@ Used for securing the Web API. Click the refresh button to the right to (re)gene
 **Apply Horizontal Flip:**<BR>
 Randomly decide to flip images horizontally.<BR>
 **Batch Size**<BR>
-"How many images to process at once per training step?",<BR>
+How many images to process at once per training step<BR>
 **Cache Latents**<BR>
 When this box is checked latents will be cached. Caching latents will use more VRAM, but improve training speed.<BR>
 
