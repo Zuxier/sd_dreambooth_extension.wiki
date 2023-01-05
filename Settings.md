@@ -1,1 +1,1 @@
-www
+Here is a list of all the setting that one can edit in the extension
