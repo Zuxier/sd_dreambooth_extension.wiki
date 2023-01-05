@@ -3,7 +3,7 @@
 
 **Getting Started**
 
-* [Basics](https://github.com/Zuxier/sd_dreambooth_extension/wiki/Basics)
+* [[Basics|Basics]]
 * [[Installing the extension|Installation]]
 * [ELI5 Training](https://github.com/Zuxier/sd_dreambooth_extension/wiki/ELI5-TRAINING)
 
