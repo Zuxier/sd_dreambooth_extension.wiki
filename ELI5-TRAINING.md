@@ -110,11 +110,11 @@ If you are training multiple concepts, repeat these steps on the other Concept t
 Check all the boxes in the **Checkpoints** section. uncheck all the boxes in the **Diffusion Weights** section.  
 
 # 4. Train
-Training is VRAM intensive. If you have used the WebUI for anything besides Dreambooth, it is recommended that your restart the A1111 project before training (just the backend, you don't need to refresh the webpage). At the time of writing, the UI may freeze, but the training process will continue to run. You can check the true progress in the console running the A1111 project If there is an error that stops training, consult the [[Troubleshooting section|Troubleshooting]] of the wiki.  
+Training is VRAM intensive. If you have used the WebUI for anything besides Dreambooth, it is recommended that your restart the A1111 project before training (just the backend, you don't need to refresh the webpage).  
 
 Hit the orange **Train** button  
 
-Training will stop when it reaches the # of epochs specified in **Training Steps Per Image (Epochs)**. You can also hit **Cancel** to stop it early.   
+Training will stop when it reaches the # of epochs specified in **Training Steps Per Image (Epochs)**. You can also hit **Cancel** to stop it early. At the time of writing, the UI may freeze, but the training process will continue to run. You can check the true progress in the console running the A1111 project If there is an error that stops training, consult the [[Troubleshooting section|Troubleshooting]] of the wiki.  
 
 # 5. Test results
 After training completes, refresh your checkpoint list. You should see your new checkpoint(s) named with the pattern `{modelname}_{step #}`. If you used **Save Frequency**, you will see multiple checkpoints with different step counts. More step = more training.  
