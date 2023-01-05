@@ -61,11 +61,19 @@ If using [filewords. this tells the string builder how the existing prompts are 
 If EMA weights are saved in a mode. these will be extracted instead of the full Unet. Probably not necessary for training or fine-tuning.<BR>
 **Generate A .ckpt file when saving during training.**<BR>
 When enable. a checkpoint will be generated at the specified epoch intervals while training is active. This also controls manual generation using the 'save weights' button while training is active.<BR>
+<BR>
 **Generate A .ckpt file when training completes.**<BR>
 When enable. a checkpoint will be generated when training completes successfully.<BR>
-Generate A .ckpt file when training is cancelled.:When enable. a checkpoint will be generated when training is cancelled by the user.
-Generate Ckpt: Generate a checkpoint at the current training level.
-Generate Class Images: Create classification images using training settings without training.
+<BR>
+**Generate A .ckpt file when training is cancelled.**<BR>
+When enable. a checkpoint will be generated when training is cancelled by the user.<BR>
+<BR>
+**Generate Ckpt**<BR>
+Generate a checkpoint at the current training level.<BR>
+<BR>
+Generate Class Images<BR>
+Create classification images using training settings without training.<BR>
+<BR>
 Generate Classification Images Using txt2img: Use the source checkpoint and TXT2IMG to generate class images.
 Generate Graph: Generate graphs from training logs showing learning rate and loss averages over the course of training.
 Generate lora weights when saving during training.: When enable. lora .pt files will be generated at each specified epoch interval during training. This also affects whether .pt files will be generated when manually clicking the 'Save Weights' button.
