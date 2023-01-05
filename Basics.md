@@ -12,6 +12,8 @@ This results in a model that doesn't need instance token, and reacts to any prom
 ## Hybrid
 By using a Instance Token in combination to [filewords] as instance prompt. The Trained Dataset will be linked to that Instance Token.
 This minimize the bleed but requires the token in every prompt (ohwx french bulldog)
+![image](https://user-images.githubusercontent.com/120954436/210855764-2f8c3241-062a-4ec8-b77b-193fff432d29.png)
+
   
 ## Lora
 LoRA, fine-tunes the "residual" of a model instead of the entire model by decomposing it into low-rank matrices and only fine-tuning certain parameters, such as the attention layers of a transformer model. This results in a much smaller model.
