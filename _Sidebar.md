@@ -3,7 +3,7 @@
 
 **Getting Started**
 
-* [Installing the extension]
+* [Installing the extension](https://github.com/Zuxier/sd_dreambooth_extension/wiki/Installation)
 * [Basics]
 
 **Advanced Stuffs**
