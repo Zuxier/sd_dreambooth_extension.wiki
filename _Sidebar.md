@@ -3,5 +3,5 @@
 
 **Getting Started**
 
-*[Installing the extension]
-*[Basics]
+* [Installing the extension]
+* [Basics]
