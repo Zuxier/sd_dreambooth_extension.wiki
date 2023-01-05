@@ -4,7 +4,7 @@
 Dreambooth is a new approach for "personalizing" text-to-image synthesis models, allowing them to generate novel photorealistic images of specific subjects in different contexts while preserving their key identifying features. The approach involves fine-tuning a pre-trained, diffusion-based text-to-image framework using low-resolution versions of the subject's images and text prompts containing a unique identifier followed by the class name of the subject. A class-specific prior preservation loss is also introduced to prevent overfitting and encourage the generation of diverse instances of the same class.
 ## Finetuning
 Finetuning is the standard approach for big datasets, only the captions of the images are used [filewords].<br />
-Class images are not used.<br />
+**Class images are not used.**<br />
 This results in a model that doesn't need instance token, and reacts to any prompt.<br />
 
 ![image](https://user-images.githubusercontent.com/120954436/210855116-f999b9df-445d-48bd-8c95-758d900d271f.png)
