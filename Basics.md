@@ -23,4 +23,7 @@ This minimize the bleed but requires the token in every prompt (ohwx french bull
 ## Lora
 LoRA, fine-tunes the "residual" of a model instead of the entire model by decomposing it into low-rank matrices and only fine-tuning certain parameters, such as the attention layers of a transformer model. This results in a much smaller model.
 
-# Tabs
+# UI
+## Tabs
+### Create
+![image](https://user-images.githubusercontent.com/120954436/210857253-d34ccaec-1169-4686-974a-4730a12dbf38.png)
