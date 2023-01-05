@@ -1,5 +1,5 @@
 **Wiki**
-* [Home]
+* [Home](https://github.com/Zuxier/sd_dreambooth_extension/wiki)
 
 **Getting Started**
 
