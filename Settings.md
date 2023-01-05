@@ -45,22 +45,24 @@ Use output of nth layer from back of text encoder (n>=1.<BR>
 **Concepts List**<BR>
 The path to the concepts JSON file. or a JSON string.<BR>
 <BR>
-Constant/Linear Starting Factor<BR>
+**Constant/Linear Starting Factor**<BR>
 Sets the initial learning rate to the main_lr * this value. If you had a target LR of .000006 and set this to .. the scheduler would start at .000003 and increase until it reached .000006.<BR>
 <BR>
-Custom Model Name<BR>
+**Custom Model Name**<BR>
 A custom name to use when saving .ckpt and .pt files. Subdirectories will also be named this.<BR>
 <BR>
-Dataset Directory<BR>
+**Dataset Directory**<BR>
 The directory containing training images.<BR>
 <BR>
-Existing Prompt Contents<BR>
+**Existing Prompt Contents**<BR>
 If using [filewords. this tells the string builder how the existing prompts are formatted.<BR>
 <BR>
-Extract EMA Weights<BR>
+**Extract EMA Weights**<BR>
 If EMA weights are saved in a mode. these will be extracted instead of the full Unet. Probably not necessary for training or fine-tuning.<BR>
-Generate A .ckpt file when saving during training.: When enable. a checkpoint will be generated at the specified epoch intervals while training is active. This also controls manual generation using the 'save weights' button while training is active.
-Generate A .ckpt file when training completes.:When enable. a checkpoint will be generated when training completes successfully.
+**Generate A .ckpt file when saving during training.**<BR>
+When enable. a checkpoint will be generated at the specified epoch intervals while training is active. This also controls manual generation using the 'save weights' button while training is active.<BR>
+**Generate A .ckpt file when training completes.**<BR>
+When enable. a checkpoint will be generated when training completes successfully.<BR>
 Generate A .ckpt file when training is cancelled.:When enable. a checkpoint will be generated when training is cancelled by the user.
 Generate Ckpt: Generate a checkpoint at the current training level.
 Generate Class Images: Create classification images using training settings without training.
