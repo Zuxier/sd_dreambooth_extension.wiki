@@ -30,7 +30,7 @@ These settings are a starting point and are probably not **optimal**. For better
 The settings on this are for ≥ 12gb VRAM. See the Low VRAM page if you have less.  
 
 # 0. Installation
-// link to installation page
+[[Installation page|Installation]].
 
 # 1. Create a dataset
 The most important step - the other settings do not matter if you have bad dataset images. Place your images in 1 directory.  
