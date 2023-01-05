@@ -288,39 +288,57 @@ Set Gradients to None When Zeroing<BR>
 When performing the backwards pas. gradients will be set to non. instead of creating a new empty tensor. This will slightly improve VRAM.<BR>
 Shuffle Tags<BR>
 When enable. tags after the first .' in a prompt will be randomly ordere. which can potentially improve training.<BR>
+<BR>
 Shuffle After Epoch<BR>
 When enable. will shuffle the dataset after the first epoch. Will enable text encoder training and latent caching (More VRAM).<BR>
+<BR>
 Source Checkpoint<BR>
 The source checkpoint to extract for training.<BR>
+<BR>
 Text Encoder Epochs<BR>
 The number of steps per image (Epoch) to train the text encoder for. Set to -1 to train the same amount as the Une. set to 0 to not train at all.<BR>
+<BR>
 Total Number of Class/Reg Images<BR>
 Total number of classification/regularization images to use. If no images exis. they will be generated. Set to 0 to disable prior preservation.<BR>
+<BR>
 Train Text Encoder<BR>
 Enabling this will provide better results and editabilit. but cost more VRAM.<BR>
+<BR>
 Train<BR>
 Start training.<BR>
+<BR>
 Train Imagic Only<BR>
 Uses Imagic for training instead of full dreamboot. useful for training with a single instance image.<BR>
+<BR>
 Training Steps Per Image (Epochs)<BR>
 This is the total number of training steps that will be performed on each instance image.<BR>
+<BR>
 Training Wizard (Object/Style)<BR>
 Calculate training parameters for a non-human subject based on number of instance images and set larning rate. Disables prior preservation.<BR>
+<BR>
 Training Wizard (Person)<BR>
 Calculate training parameters for a human subject based on number of instance images and set learning rate. Enables prior preservation.<BR>
+<BR>
 Use 8bit Adam<BR>
 Enable this to save VRAM.<BR>
+<BR>
 Use CPU Only (SLOW)<BR>
 Guess what - this will be incredibly slo. but it will work for < 8GB GPUs.<BR>
+<BR>
 Use Concepts List<BR>
 Train multiple concepts from a JSON file or string.<BR>
+<BR>
 Use Epoch Values for Save Frequency<BR>
 When enable. save frequencies below are based on number of epochs. When disable. frequencies are based on number of training steps.<BR>
+<BR>
 Use Lifetime Epochs When Saving<BR>
 When checke. will save preview images and checkpoints using lifetime epoch. versus current training epochs.<BR>
+<BR>
 Use Lifetime Steps When Saving<BR>
 When checke. will save preview images and checkpoints using lifetime step. versus current training steps.<BR>
+<BR>
 Use EMA<BR>
 Enabling this will provide better results and editabilit. but cost more VRAM.<BR>
-Use LORA<BR>
+<BR>
+**Use LORA**<BR>
 Uses Low-rank Adaptation for Fast Text-to-Image Diffusion Fine-tuning. Uses less VRA. saves a .pt file instead of a full checkpoint<BR>
