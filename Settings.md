@@ -226,66 +226,97 @@ Number of Hard Resets<BR>
 Number of hard resets of the lr in cosine_with_restarts scheduler.<BR>
 Number of Samples to Generate<BR>
 How many samples to generate per subject.<BR>
+<BR>
 Pad Tokens<BR>
 Pad the input images token length to this amount. You probably want to do this.<BR>
+<BR>
 Pause After N Epochs<BR>
 Number of epochs after which training will be paused for the specified time. Useful if you want to give your GPU a rest.<BR>
+<BR>
 Performance Wizard (WIP)<BR>
 Attempt to automatically set training parameters based on total VRAM. Still under development.<BR>
+<BR>
 Polynomial Power<BR>
 Power factor of the polynomial scheduler.<BR>
+<BR>
 Pretrained VAE Name or Path<BR>
 To use an alternate VA. you can specify the path to a directory containing a pytorch_model.bin representing your VAE.<BR>
+<BR>
 Preview Prompts<BR>
 Generate a JSON representation of prompt data used for training.<BR>
+<BR>
 Prior Loss Weight<BR>
 Prior loss weight.<BR>
+<BR>
 Resolution<BR>
 The resolution of input images. You probably want to pre-process them to match this.<BR>
+<BR>
 Sample CFG Scale<BR>
 The Classifier-Free Guidance Scale to use for preview images.<BR>
+<BR>
 Sample Image Prompt<BR>
 The prompt to use when generating preview images.<BR>
+<BR>
 Sample Prompt<BR>
 The prompt to use to generate a sample imag.<BR>
+<BR>
 Sample Prompt Template File<BR>
 The path to a txt file to use for sample prompts. Use [filewords] or [name] to insert class token in sample prompt.<BR>
+<BR>
 Sample Negative Prompt<BR>
 A negative prompt to use when generating preview images.<BR>
+<BR>
 Sample Seed<BR>
 The seed to use when generating samples. Set to -1 to use a random seed every time.<BR>
+<BR>
 Sample Steps<BR>
 The number of steps to use when generating classifier/regularization images.<BR>
+<BR>
 Sanity Sample Prompt<BR>
 A prompt used to generate a 'baseline' image that will be created with other samples to verify model fidelity.<BR>
+<BR>
 Sanity Sample Seed<BR>
 The seed to use when generating the validation sample image. -1 is not supported.<BR>
+<BR>
 Scale Position<BR>
 The percent in training where the 'final' learning rate should be achieved. If training at 100 epochs and this is set to 0.2. the final LR will be reached at epoch 25.<BR>
+<BR>
 Save Checkpoint to Subdirectory<BR>
 When enable. checkpoints will be saved to a subdirectory in the selected checkpoints folder.<BR>
+<BR>
 Save Settings<BR>
 Save the current training parameters to the model config file.<BR>
+<BR>
 Save separate diffusers snapshots when saving during training.<BR>
 When enable. a unique snapshot of the diffusion weights will be saved at each specified epoch interval. This uses more HDD space (A LOT. but allows resuming from trainin. including the optimizer state.<BR>
+<BR>
 Save separate diffusers snapshots when training completes.<BR>
 When enable. a unique snapshot of the diffusion weights will be saved when training completes. This uses more HDD spac. but allows resuming from training including the optimizer state.<BR>
+<BR>
 Save separate diffusers snapshots when training is cancelled.<BR>
 When enable. a unique snapshot of the diffusion weights will be saved when training is canceled. This uses more HDD spac. but allows resuming from training including the optimizer state.<BR>
+<BR>
 Save Model Frequency (Epochs)<BR>
 Save a checkpoint every N epochs.<BR>
+<BR>
 Save Preview(s) Frequency (Epochs)<BR>
 Generate preview images every N epochs.<BR>
+<BR>
 Save Model Frequency (Step)<BR>
 Save a checkpoint every N epochs. Must be divisible by batch number.<BR>
+<BR>
 Save Preview(s) Frequency (Step)<BR>
 Generate preview images every N steps. Must be divisible by batch number.<BR>
+<BR>
 Save Weights<BR>
 Save weights/checkpoint/snapshot as specified in the saving section for saving 'during' training.<BR>
+<BR>
 Scheduler<BR>
 Model scheduler to use. Only applies to models before 2.0.<BR>
+<BR>
 Set Gradients to None When Zeroing<BR>
 When performing the backwards pas. gradients will be set to non. instead of creating a new empty tensor. This will slightly improve VRAM.<BR>
+<BR>
 Shuffle Tags<BR>
 When enable. tags after the first .' in a prompt will be randomly ordere. which can potentially improve training.<BR>
 <BR>
