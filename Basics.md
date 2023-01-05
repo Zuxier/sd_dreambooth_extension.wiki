@@ -30,3 +30,6 @@ LoRA, fine-tunes the "residual" of a model instead of the entire model by decomp
 ## Tabs
 ### Create
 ![image](https://user-images.githubusercontent.com/120954436/210857253-d34ccaec-1169-4686-974a-4730a12dbf38.png)
+### 
+![image](https://user-images.githubusercontent.com/120954436/210860835-1b38b22b-9eea-4ab7-b795-76635fbfc1f8.png)
+
