@@ -12,7 +12,7 @@ It also adds several other features, including training multiple concepts simult
 
 **Advanced Stuffs**
 
-* [all settings explained]
+* [all settings explained](https://github.com/Zuxier/sd_dreambooth_extension/wiki/Settings)
 * [API](https://github.com/Zuxier/sd_dreambooth_extension/wiki/API)
 
 **Troubleshoot**
