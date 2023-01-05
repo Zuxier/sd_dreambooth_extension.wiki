@@ -6,8 +6,6 @@
 * [Installing the extension]
 * [Basics]
 
-**Getting Started**
-
 **Advanced Stuffs**
 
 * [all settings explained]
