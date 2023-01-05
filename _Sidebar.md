@@ -8,7 +8,7 @@
 
 **Advanced Stuffs**
 
-* [all settings explained]
+* [All settings explained](https://github.com/Zuxier/sd_dreambooth_extension/wiki/Settings)
 * [API](https://github.com/Zuxier/sd_dreambooth_extension/wiki/API)
 
 **Troubleshoot**
