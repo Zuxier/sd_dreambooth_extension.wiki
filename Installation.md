@@ -1,2 +1,2 @@
-# Installation
+# From the Extension list
 To install, simply go to the "Extensions" tab in the SD Web UI, select the "Available" sub-tab, pick "Load from:" to load the list of extensions, and finally, click "install" next to the Dreambooth entry.
