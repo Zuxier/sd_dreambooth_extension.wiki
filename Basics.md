@@ -34,5 +34,9 @@ LoRA, fine-tunes the "residual" of a model instead of the entire model by decomp
 ![image](https://user-images.githubusercontent.com/120954436/210860835-1b38b22b-9eea-4ab7-b795-76635fbfc1f8.png)
 ### Concepts
 ![image](https://user-images.githubusercontent.com/120954436/210870442-fedadcb1-2ea0-4b66-b777-293c69bb9320.png)
+### Saving
+![image](https://user-images.githubusercontent.com/120954436/210871568-738e1e0b-9b62-4e36-a121-413f023eca22.png)
+### Generate
+![image](https://user-images.githubusercontent.com/120954436/210871752-1d48a427-3ebd-445a-9039-3e9128edd366.png)
 
 
