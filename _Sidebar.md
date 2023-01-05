@@ -9,7 +9,7 @@
 **Advanced Stuffs**
 
 * [all settings explained]
-* [api]
+* [API](https://github.com/Zuxier/sd_dreambooth_extension/wiki/API)
 
 **Troubleshoot**
 * [Out of memory]
