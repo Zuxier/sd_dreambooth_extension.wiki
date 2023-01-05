@@ -95,7 +95,7 @@ Set **Instance Token**. This will be the keyword you use in prompts after comple
 `alexa` - bad. Your source model already has many association for `alexa`  
 `sks123` - bad. This is actually interpreted as `sks` `1` `2` `3`, you may as well pick something like `alexa`  
 `timwalz` - okay. Combining first and last will give a more unique string than just a first name and is still easy to remember.  
-`ohwx nlwx` - great. These 2 are taken from the bottom of [this list](https://github.com/2kpr/dreambooth-tokens/blob/main/all_single_tokens_to_4_characters.txt). They are totally unique, but hard to remember.  
+`ohwx` - great. Taken from the bottom of [this list](https://github.com/2kpr/dreambooth-tokens/blob/main/all_single_tokens_to_4_characters.txt). Totally unique, but hard to remember.  
 Set **Class Token**. This is the initializer for your token. If you are training on pictures of your dog, you would put `dog` or `photo of dog` if they're all photos.
 ### Prompts
 Set **Instance Prompt** to `[filewords]`.  
