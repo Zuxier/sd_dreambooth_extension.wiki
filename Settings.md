@@ -1,7 +1,7 @@
 Here is a list of all the setting that one can edit in the extension
 
-    **Amount of time to pause between Epochs (s):**
-    "When 'Pause After N Epochs' is greater than 0, this is the amount of time, in seconds, that training will be paused for" <BR>
+**Amount of time to pause between Epochs (s):**
+"When 'Pause After N Epochs' is greater than 0, this is the amount of time, in seconds, that training will be paused for" <BR>
     "API Key": "Used for securing the Web API. Click the refresh button to the right to (re)generate your key, the trash icon to remove it.",
     "Apply Horizontal Flip": "Randomly decide to flip images horizontally.",
     "Batch Size": "How many images to process at once per training step?",
