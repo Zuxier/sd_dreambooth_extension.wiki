@@ -56,8 +56,8 @@ Saving is well, saving related stuffs<BR>
 ![image](https://user-images.githubusercontent.com/120954436/210871568-738e1e0b-9b62-4e36-a121-413f023eca22.png)
 ### Generate
 If you didn't want to commit your precious free bytes to the ckpt files in the saving tab...<BR>
-Good news! This is where can try out you model till you are sure it deserves a ckpt, remember **half models**<BR>
-You can even do some other activities to pass the time<BR>
+Good news! This is where can try out you model till you are sure it deserves a ckpt, remember **half models**.<BR>
+You can even do some other activities to pass the time.<BR>
 <BR>
 ![image](https://user-images.githubusercontent.com/120954436/210871752-1d48a427-3ebd-445a-9039-3e9128edd366.png)
 ### Output
