@@ -2,24 +2,8 @@
 * [Preamble](#preamble)
 * [0. Installation](#0-installation)
 * [1. Create a dataset](#1-create-a-data-set)
-  * [Source Images](#source-images)
-    * [What makes good training images?](#what-makes-good-training-images)
-    * [What makes bad training images?](#what-makes-bad-training-images)
-  * [Preprocess](#preprocess)
 * [2. Create a model](#2-create-a-model)
-  * [Create tab](#create-tab)
 * [3. Settings](#3-settings)
-  * [Settings tab](#settings-tab)
-    * [General](#general)
-    * [Intervals](#intervals)
-    * [Learning Rate](#learning-rate)
-    * [Advanced](#advanced)
-  * [Concepts tab](#concepts-tab)
-    * [Directories](#directories)
-    * [Filewords](#filewords)
-    * [Prompts](#prompts)
-    * [Image Generation](#image-generation)
-  * [Saving tab](#saving-tab)
 * [4. Train](#4-train)
 * [5. Test results](#5-test-results)
 * [6. Other info](#6-other-info)
@@ -95,7 +79,7 @@ Set **Instance Token**. This will be the keyword you use in prompts after comple
 `alexa` - bad. Your source model already has many association for `alexa`.  
 `sks123` - bad. This is actually interpreted as `sks` `1` `2` `3`, you may as well pick something like `alexa`.  
 `timwalz` - okay. Combining first and last will give a more unique string than just a first name and is still easy to remember.  
-`ohwx` - great. Taken from the bottom of [this list](https://github.com/2kpr/dreambooth-tokens/blob/main/all_single_tokens_to_4_characters.txt). Totally unique, but hard to remember. But if you don't use it, you will regret it.
+`ohwx` - great. Taken from the bottom of [this list](https://github.com/2kpr/dreambooth-tokens/blob/main/all_single_tokens_to_4_characters.txt). Totally unique, but hard to remember. But if you don't use it, you will regret it.  
 
 Set **Class Token**. This is the initializer for your token. If you are training on pictures of your dog, you would put `dog` or `photo of dog` if they're all photos.
 ### Prompts
@@ -112,7 +96,7 @@ Check all the boxes in the **Checkpoints** section. uncheck all the boxes in the
 # 4. Train
 Training is VRAM intensive. If you have used the WebUI for anything besides Dreambooth, it is recommended that your restart the A1111 project before training (just the backend, you don't need to refresh the webpage).  
 
-Hit the **orange** **Train** button, the red is for nukes!
+Hit the **orange Train** button, the red is for nukes!
 
 Training will stop when it reaches the # of epochs specified in **Training Steps Per Image (Epochs)**. You can also hit **Cancel** to stop it early. At the time of writing, the UI may freeze, but the training process will continue to run. You can check the true progress in the console running the A1111 project If there is an error that stops training, consult the [[Troubleshooting section|Troubleshooting]] of the wiki.  
 
