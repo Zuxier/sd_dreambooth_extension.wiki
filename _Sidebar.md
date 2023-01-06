@@ -13,8 +13,9 @@
 * [[API|API]]
 
 **Troubleshooting**
-* [[Out of memory|Troubleshooting#low-vram]]
-* [Overtrain]
+* [[Out of memory|Troubleshooting#OOM]]
+* [Overtrain|Troubleshooting#Overtrain]
+* [Debugging|Debugging]
 
 **Changelog of main revisions**
 
