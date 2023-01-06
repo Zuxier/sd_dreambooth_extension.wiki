@@ -27,7 +27,7 @@
 
 # Preamble
 These settings are a starting point and are probably not **optimal**. For better results, read the rest of the wiki and do your own testing to get a better understanding of how to create datasets and configure the settings.  
-The settings on this are for ≥ 12gb VRAM. See the [[Low VRAM page|Low VRAM]] if you have less.  
+The settings on this are for ≥ 12gb VRAM. See the [[Low VRAM page|Troubleshooting#low-vram]] if you have less.  
 
 # 0. Installation
 [[Installation page|Installation]].
