@@ -1,7 +1,9 @@
 # OOM
+To get the most out of your training a card with at least 12GB of VRAM is reccomended
+**Supported currently are only 10GB and higher VRAM GPUs**
 
 # Low VRAM
-Settings known to use more VRAM
+## Settings known to use more VRAM
 * High Batch Size
 * Set Gradients to None When Zeroing
 * Use EMA
@@ -9,7 +11,7 @@ Settings known to use more VRAM
 * Default Memory attention
 * Cache Latents
 * Text Encoder
-Settings that lowers VRAM
+## Settings that lowers VRAM
 * Low Batch Size
 * Gradient Checkpointing
 * fp16/bf16 precision
