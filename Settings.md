@@ -64,13 +64,13 @@ When enable. a checkpoint will be generated when training completes successfully
 When enable. a checkpoint will be generated when training is cancelled by the user.<BR>
 <BR>
 **Save separate diffusers snapshots when saving during training.**<BR>
-When enable. a unique snapshot of the diffusion weights will be saved at each specified epoch interval. This uses more HDD space (A LOT. but allows resuming from trainin. including the optimizer state. <BR>
+When enable. a unique snapshot of the diffusion weights will be saved at each specified epoch interval. This uses more HDD space (A LOT. but allows resuming from trainin. including the optimizer state. 
 <BR>
 **Save separate diffusers snapshots when training completes.**<BR>
-When enable. a unique snapshot of the diffusion weights will be saved when training completes. This uses more HDD spac. but allows resuming from training including the optimizer state.<BR>
+When enable. a unique snapshot of the diffusion weights will be saved when training completes. This uses more HDD spac. but allows resuming from training including the optimizer state.
 <BR>
 **Save separate diffusers snapshots when training is cancelled.**<BR>
-When enable. a unique snapshot of the diffusion weights will be saved when training is canceled. This uses more HDD spac. but allows resuming from training including the optimizer state. <BR>
+When enable. a unique snapshot of the diffusion weights will be saved when training is canceled. This uses more HDD spac. but allows resuming from training including the optimizer state. 
 <BR>
 # Generate
 <BR>
@@ -103,6 +103,6 @@ How many samples to generate.
 **Sample Steps**<BR>
 The number of steps to use when generating the sample image<BR>
 <BR>
-**Sample CFG Scale**<BR>
+**Sample CFG Scale<BR>
 The Classifier-Free Guidance Scale to use for preview images.<BR>
 <BR>
