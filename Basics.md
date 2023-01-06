@@ -7,6 +7,8 @@ A class-specific prior preservation loss is also introduced to prevent overfitti
 **TLDR: few of your images+model images => good model**
 
 ![image](https://user-images.githubusercontent.com/120954436/210856202-f26866ff-eb1b-462f-ac98-ff8f45f9f0e0.png)
+![reagan](https://user-images.githubusercontent.com/120954436/211090080-cf60125e-5023-4392-a80e-b4968b364c05.png)
+
 
 ## Finetuning
 Finetuning is the standard approach for big datasets, only the captions of the images are used [filewords].<br />
