@@ -102,6 +102,6 @@ How many samples to generate.
 **Sample Steps**<BR>
 The number of steps to use when generating the sample image<BR>
 <BR>
-**Sample CFG Scale<BR>
+**Sample CFG Scale**<BR>
 The Classifier-Free Guidance Scale to use for preview images.<BR>
 <BR>
