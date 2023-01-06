@@ -151,79 +151,120 @@ Uses Imagic for training instead of full dreamboot. useful for training with a s
 This is the total number of training steps that will be performed on each instance image. Training Wizard (Object/Style)<BR>
 Calculate training parameters for a non-human subject based on number of instance images and set larning rate. Disables prior preservation. Training Wizard (Person)<BR>
 Calculate training parameters for a human subject based on number of instance images and set learning rate. Enables prior preservation. Use 8bit Adam<BR>
-Enable this to save VRAM. Use CPU Only (SLOW)<BR>
-Guess what - this will be incredibly slo. but it will work for < 8GB GPUs. Use Concepts List<BR>
-Train multiple concepts from a JSON file or string. Use Epoch Values for Save Frequency<BR>
+Enable this to save VRAM.
+<BR>
+Use CPU Only (SLOW)<BR>
+Guess what - this will be incredibly slo. but it will work for < 8GB GPUs.<BR>
+<BR>
+Use Concepts List<BR>
+Train multiple concepts from a JSON file or string.<BR>
+<BR>
+Use Epoch Values for Save Frequency<BR>
 When enable. save frequencies below are based on number of epochs. When disable. frequencies are based on number of training steps. Use Lifetime Epochs When Saving<BR>
 When checke. will save preview images and checkpoints using lifetime epoch. versus current training epochs. Use Lifetime Steps When Saving<BR>
 When checke. will save preview images and checkpoints using lifetime step. versus current training steps. Use EMA<BR>
 Enabling this will provide better results and editabilit. but cost more VRAM. Use LORA<BR>
-Uses Low-rank Adaptation for Fast Text-to-Image Diffusion Fine-tuning. Uses less VRA. saves a .pt file instead of a full checkpointGenerate Classification Images Using txt2img<BR>
+Uses Low-rank Adaptation for Fast Text-to-Image Diffusion Fine-tuning. Uses less VRA. saves a .pt file instead of a full checkpointGenerate Classification 
+<BR>
+Images Using txt2img<BR>
 Use the source checkpoint and TXT2IMG to generate class images.<BR>
+<BR>
 Generate Graph<BR>
 Generate graphs from training logs showing learning rate and loss averages over the course of training.<BR>
+<BR>
 Generate lora weights when saving during training.<BR>
 When enable. lora .pt files will be generated at each specified epoch interval during training. This also affects whether .pt files will be generated when manually clicking the 'Save Weights' button.<BR>
+<BR>
 Generate lora weights when training completes.<BR>
 When enable. lora .pt files will be generated when training completes.<BR>
+<BR>
 Generate lora weights when training is cancelled.<BR>
 When enable. lora .pt files will be generated when training is cancelled by the user.<BR>
+<BR>
 Generate Sample Images<BR>
 Generate sample images using the currently saved diffusers model.<BR>
+<BR>
 Generate Samples<BR>
 Trigger sample generation after the next training epoch.<BR>
+<BR>
 Gradient Accumulation Steps<BR>
 Number of updates steps to accumulate before performing a backward/update pass. You should try to make this the same as your batch size.<BR>
+<BR>
 Gradient Checkpointing<BR>
 This is a technique to reduce memory usage by clearing activations of certain layers and recomputing them during a backward pass. Effectivel. this trades extra computation time for reduced memory usage.<BR>
+<BR>
 Graph Smoothing Steps<BR>
 How many timesteps to smooth graph data over. A lower value means a more jagged graph with more informatio. higher value will make things prettier but slightly less accurate.<BR>
+<BR>
 Half Model<BR>
 Enable this to generate model with fp16 precision. Results in a smaller checkpoint with minimal loss in quality.<BR>
+<BR>
 HuggingFace Token<BR>
 Your huggingface token to use for cloning files.<BR>
+<BR>
 Import Model from Huggingface Hub<BR>
 Import a model from Huggingface.co instead of using a local checkpoint. Hub model MUST contain diffusion weights.<BR>
+<BR>
 Instance Prompt<BR>
 A prompt describing the subject. Use [Filewords] to parse image filename/.txt to insert existing prompt here.<BR>
+<BR>
 Instance Token<BR>
 When using [filewords. this is the instance identifier that is unique to your subject. Should be a single word.<BR>
+<BR>
 Learning Rate Scheduler<BR>
 The learning rate scheduler to use. All schedulers use the provided warmup time except for 'constant'.<BR>
+<BR>
 Learning Rate Warmup Steps<BR>
 Number of steps for the warmup in the lr scheduler. LR will start at 0 and increase to this value over the specified number of steps.<BR>
+<BR>
 Learning Rate<BR>
 The rate at which the model learns. Default is 2e-6.<BR>
+<BR>
 Load Settings<BR>
 Load last saved training parameters for the model.<BR>
+<BR>
 Log Memory<BR>
 Log the current GPU memory usage.<BR>
+<BR>
 Lora Model<BR>
 The Lora model to load for continued fine-tuning or checkpoint generation.<BR>
+<BR>
 Lora UNET Learning Rate<BR>
 The learning rate at which to train lora unet. Regular learning rate is ignored.<BR>
+<BR>
 Lora Text Learning Rate<BR>
 The learning rate at which to train lora text encoder. Regular learning rate is ignored.<BR>
+<BR>
 Lora Text Weight<BR>
 What percentage of the lora weights should be applied to the text encoder when creating a checkpoint.<BR>
+<BR>
 Lora Weight<BR>
 What percentage of the lora weights should be applied to the unet when creating a checkpoint.<BR>
+<BR>
 Max Token Length<BR>
 Maximum token length to respect. You probably want to leave this at 75.<BR>
+<BR>
 Memory Attention<BR>
 The type of memory attention to use. 'Xformers' will provide better performance than flash_attentio. but requires a separate installation.<BR>
+<BR>
 Min Learning Rate<BR>
 The minimum learning rate to decrease to over time.<BR>
+<BR>
 Mixed Precision<BR>
 Use FP16 or BF16 (if available) will help improve memory performance. Required when using 'xformers'.<BR>
+<BR>
 Model Path<BR>
 The URL to the model on huggingface. Should be in the format of 'developer/model_name'.<BR>
+<BR>
 Model<BR>
 The model to train.<BR>
+<BR>
 Name<BR>
 The name of the model to create.<BR>
+<BR>
 Number of Hard Resets<BR>
 Number of hard resets of the lr in cosine_with_restarts scheduler.<BR>
+<BR>
 Number of Samples to Generate<BR>
 How many samples to generate per subject.<BR>
 <BR>
