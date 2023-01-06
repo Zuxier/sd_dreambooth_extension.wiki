@@ -40,4 +40,7 @@ LoRA, fine-tunes the "residual" of a model instead of the entire model by decomp
 ![image](https://user-images.githubusercontent.com/120954436/210871752-1d48a427-3ebd-445a-9039-3e9128edd366.png)
 ### Output
 ![image](https://user-images.githubusercontent.com/120954436/210873389-2f0a0a4f-eef3-430a-8412-a5116de34aed.png)
-
+The output section of the extension inform of the status of the extension.<BR>
+It will show training progress during training, showing the current steps, the total steps, the lifetime steps and the trained epochs<BR>
+On training completion it will show a generated sample image paired with a loss graph and a VRAM usage graph<BR>
+<BR>
