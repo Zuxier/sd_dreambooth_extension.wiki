@@ -8,7 +8,7 @@ The name of the model to create.<BR>
 Import Model from Huggingface Hub<BR>
 Import a model from Huggingface.co instead of using a local checkpoint. Hub model MUST contain diffusion weights.
 <BR>
-Source Checkpoint<BR>
+**Source Checkpoint**<BR>
 The source checkpoint to extract for training.<BR>
 <BR>
 **Extract EMA Weights**<BR>
