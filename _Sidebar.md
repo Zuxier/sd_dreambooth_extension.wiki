@@ -1,5 +1,5 @@
 **Wiki**
-* [[Home|wiki]]
+* [Home](https://github.com/d8ahazard/sd_dreambooth_extension/wiki)
 
 **Getting Started**
 
