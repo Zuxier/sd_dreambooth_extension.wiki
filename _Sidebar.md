@@ -1,5 +1,5 @@
 **Wiki**
-* [Home|wiki]
+* [[Home|wiki]]
 
 **Getting Started**
 
