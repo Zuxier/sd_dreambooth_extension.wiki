@@ -80,7 +80,7 @@ Create classification images using training settings without training.<BR>
 Generate a JSON representation of prompt data used for training.<BR>
 <BR>
 **Generate Graph**<BR>
-Generate graphs from training logs showing learning rate and loss averages over the course of training.
+Generate graphs from training logs showing learning rate and loss averages over the course of training.<BR>
 <BR>
 **Graph Smoothing Steps**<BR>
 How many timesteps to smooth graph data over. A lower value means a more jagged graph with more informatio. higher value will make things prettier but slightly less accurate.<BR>
