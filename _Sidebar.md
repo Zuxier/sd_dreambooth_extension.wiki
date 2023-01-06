@@ -1,16 +1,16 @@
 **Wiki**
-* [Home](https://github.com/Zuxier/sd_dreambooth_extension/wiki)
+* [Home|wiki]
 
 **Getting Started**
 
 * [[Basics|Basics]]
 * [[Installing the extension|Installation]]
-* [ELI5 Training](https://github.com/Zuxier/sd_dreambooth_extension/wiki/ELI5-TRAINING)
+* [[ELI5 Training|ELI5-TRAINING]]
 
 **Advanced Stuffs**
 
-* [All settings explained](https://github.com/Zuxier/sd_dreambooth_extension/wiki/Settings)
-* [API](https://github.com/Zuxier/sd_dreambooth_extension/wiki/API)
+* [[All settings explained|Settings]]
+* [[API|API]]
 
 **Troubleshoot**
 * [Out of memory]
