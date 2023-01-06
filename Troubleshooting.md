@@ -1,5 +1,5 @@
 # OOM
-To get the most out of your training a card with at least 12GB of VRAM is reccomended
+To get the most out of your training a card with at least 12GB of VRAM is reccomended.<BR>
 **Supported currently are only 10GB and higher VRAM GPUs**
 
 # Low VRAM
