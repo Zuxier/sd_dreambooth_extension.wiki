@@ -1,8 +1,7 @@
-Here is a list of all the setting that one can edit in the extension<BR>
+**Here is a list of all the setting that one can edit in the extension**<BR>
 <BR>
 # Create model tab
-<BR>
-Name<BR>
+**Name** <BR>
 The name of the model to create.<BR>
 <BR>
 Import Model from Huggingface Hub<BR>
@@ -18,7 +17,7 @@ If EMA weights are saved in a mode. these will be extracted instead of the full 
 Model scheduler to use. Only applies to models before 2.0.<BR>
 <BR>
 # Settings model tab
-<BR>
+
 
 
 
@@ -32,7 +31,7 @@ Model scheduler to use. Only applies to models before 2.0.<BR>
 
 
 # Concepts
-<BR>
+
 
 
 
@@ -43,7 +42,7 @@ Model scheduler to use. Only applies to models before 2.0.<BR>
 
 
 # Saving
-<BR>
+
 **Custom Model Name**<BR>
 A custom name to use when saving .ckpt and .pt files. Subdirectories will also be named this.<BR>
 <BR>
@@ -64,16 +63,16 @@ When enable. a checkpoint will be generated when training completes successfully
 When enable. a checkpoint will be generated when training is cancelled by the user.<BR>
 <BR>
 **Save separate diffusers snapshots when saving during training.**<BR>
-When enable. a unique snapshot of the diffusion weights will be saved at each specified epoch interval. This uses more HDD space (A LOT. but allows resuming from trainin. including the optimizer state. 
+When enable. a unique snapshot of the diffusion weights will be saved at each specified epoch interval. This uses more HDD space (A LOT. but allows resuming from trainin. including the optimizer state. <BR>
 <BR>
 **Save separate diffusers snapshots when training completes.**<BR>
-When enable. a unique snapshot of the diffusion weights will be saved when training completes. This uses more HDD spac. but allows resuming from training including the optimizer state.
+When enable. a unique snapshot of the diffusion weights will be saved when training completes. This uses more HDD spac. but allows resuming from training including the optimizer state.<BR>
 <BR>
 **Save separate diffusers snapshots when training is cancelled.**<BR>
-When enable. a unique snapshot of the diffusion weights will be saved when training is canceled. This uses more HDD spac. but allows resuming from training including the optimizer state. 
+When enable. a unique snapshot of the diffusion weights will be saved when training is canceled. This uses more HDD spac. but allows resuming from training including the optimizer state. <BR>
 <BR>
 # Generate
-<BR>
+
 **Generate Class Images**<BR>
 Create classification images using training settings without training.<BR>
 <BR>
