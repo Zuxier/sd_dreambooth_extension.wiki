@@ -14,8 +14,8 @@
 
 **Troubleshooting**
 * [[Out of memory|Troubleshooting#OOM]]
-* [Overtrain|Troubleshooting#Overtrain]
-* [Debugging|Debugging]
+* [[Overtrain|Troubleshooting#Overtrain]]
+* [[Debugging|Debugging]]
 
 **Changelog of main revisions**
 
