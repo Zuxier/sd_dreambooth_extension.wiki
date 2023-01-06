@@ -12,8 +12,8 @@
 * [[All settings explained|Settings]]
 * [[API|API]]
 
-**Troubleshoot**
-* [Out of memory]
+**Troubleshooting**
+* [[Out of memory|Troubleshooting#low-vram]]
 * [Overtrain]
 
 **Changelog of main revisions**
