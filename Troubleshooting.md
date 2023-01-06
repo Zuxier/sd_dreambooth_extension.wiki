@@ -17,5 +17,5 @@ To get the most out of your training a card with at least 12GB of VRAM is reccom
 * fp16/bf16 precision
 * xformers/flash_attention
 * Step Ratio of Text Encoder Training 0 (no text encoder)
-# Ovetraining
+# Overtraining
 wip
